@@ -1,0 +1,6 @@
+{
+  "name": "黑死病的余烬",
+  "description": "一款黑死病时期灰暗中世纪风格的互动视觉小说游戏，包含哈梅尔的彩衣吹笛人、瘟疫医生等暗黑传说，多结局系统，并支持像素级美术风格、动态卷轴、存档读档与合成复古音乐器乐BGM。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
